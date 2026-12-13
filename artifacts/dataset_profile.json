@@ -1,0 +1,33 @@
+{
+  "rows": 10000,
+  "columns": 14,
+  "missing_cells": 0,
+  "duplicate_rows": 0,
+  "churn_count": 2037,
+  "retained_count": 7963,
+  "churn_rate": 0.2037,
+  "dropped_columns": [
+    "CustomerId",
+    "Surname",
+    "Year"
+  ],
+  "features_used": [
+    "CreditScore",
+    "Geography",
+    "Gender",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "HasCrCard",
+    "IsActiveMember",
+    "EstimatedSalary",
+    "BalanceSalaryRatio",
+    "ProductDensity",
+    "EngagementProduct",
+    "AgeTenureInteraction"
+  ],
+  "train_rows": 8000,
+  "test_rows": 2000,
+  "best_model": "Gradient Boosting"
+}
